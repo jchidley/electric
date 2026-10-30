@@ -1,1 +1,6 @@
 /target
+
+# Household originals, personal details, session archives and third-party snapshots.
+# Local consolidation only: do not publish without a separate privacy/licensing review.
+/private/
+__pycache__/
