@@ -2,6 +2,8 @@
 
 Checked **27 October 2026**, by reading the linked publisher/vendor pages. Availability and marketing claims can change. No paid standard was acquired, no product installed/trialled and no purchase made.
 
+A subsequent bounded live check is recorded in the [31 October source register](source-register.md). It reconfirms the IET edition baseline but does not verify every related standard or resolve the FI/form conflict below. Use the [scope map](standards-scope.md) and [domestic work checklist](domestic-work-checklist.md) for broader applicability.
+
 ## Standards baseline
 
 The [IET current-edition page](https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/ensure-you-are-up-to-date-with-bs-7671/) identifies **BS 7671:2018+A4:2026** as current and says the A2 transition ended **15 October 2026**. “2018” remains the base edition year; A4 is the 2026 amendment, not a separate “A4 2018” standard.

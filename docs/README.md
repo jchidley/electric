@@ -6,6 +6,9 @@ Assessment date: **27 October 2026**. This is an evidence baseline and implement
 - [Evidence inventory](evidence-inventory.md): what was consolidated and its provenance.
 - [What we can say today](current-assessment.md): observations, limitations and missing evidence.
 - [Standards and available tools](standards-and-tools.md): current A4 sources and build/buy options.
+- [UK domestic standards scope](standards-scope.md): related installation/product standards, conditional systems and nation-specific legal boundaries.
+- [Source verification register](source-register.md): live official-source checks, access limits and unresolved standard editions.
+- [Domestic work checklist](domestic-work-checklist.md): applicability, building interfaces, stop conditions and software rule acceptance.
 - [Whole-house testing system proposal](testing-system-plan.md): smallest useful system and validation gates.
 - [A4 IET-based draft forms](form-drafts.md): populated private EIC/EICR drafts, editable shared evidence and regeneration.
 
