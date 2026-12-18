@@ -22,7 +22,7 @@ Re-extract staged workbooks:
 
 ```bash
 uv run --no-project python scripts/consolidate_evidence.py
-uv run --no-project python -m unittest discover -s tests
+uv run --no-project --with pymupdf==2.0 python -m unittest discover -s tests
 ```
 
 Do not run the old calculator binaries to regenerate evidence: they overwrite Markdown files. Their arithmetic and standards assumptions have not been approved.

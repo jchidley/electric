@@ -27,8 +27,8 @@ Work scope/type and responsible designer/constructor; actual inspection/test dat
 ## Regeneration
 
 ```bash
-uv run --no-project --with pymupdf python scripts/build_draft_forms.py
-uv run --no-project --with pymupdf python -m unittest discover -s tests
+uv run --no-project --with pymupdf==2.0 python scripts/build_draft_forms.py
+uv run --no-project --with pymupdf==2.0 python -m unittest discover -s tests
 ```
 
 For a first run without an existing master, create **`private/form-identity.json`**

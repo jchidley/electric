@@ -7,8 +7,9 @@ Use with the [standards map](standards-scope.md) and [source register](source-re
 - **Purpose:** explanation, proposed design, alteration, fault diagnosis, initial verification or periodic condition assessment?
 - **Location/use:** UK nation, dwelling type, owner-occupied/rented/HMO, communal areas or workplace elements; relevant work/assessment date.
 - **Existing evidence:** installed versus proposed equipment, circuit identity and topology, prior certificates, changes and present observations. Separate current readings from historical/reported data.
-- **Supply:** confirmed earthing arrangement, service characteristics, origin and downstream boards, protective devices and any alternative source. Do not infer TN-S/TN-C-S from appearances or old records alone.
-- **Circuit design:** load and distribution, actual cable construction/CPC, route, installation method, insulation/grouping/temperature, length, voltage drop, overload/fault protection, disconnection and protective-device data.
+- **Supply:** confirmed earthing arrangement, service characteristics, origin and downstream boards, protective devices and any alternative source. Establish supply/earthing arrangement and protective-device characteristics before applying disconnection, bonding, RCD or fault-current rules; do not infer TN-S/TN-C-S from appearances or old records alone, and do not conflate R1+R2, ring end-to-end values, Ze, Zs, L–N PSC and PEFC.
+- **Circuit design:** load and distribution, actual cable construction/CPC, route, installation method, insulation/grouping/temperature, length, voltage drop, overload/fault protection, disconnection and protective-device data. Distinguish protective-device rating, design current, installed cable current-carrying capacity and actual current; never infer a safe rating from conductor size alone.
+- **Ring finals:** do not assume equal sharing or describe each leg as half the circuit rating. Identify whether the ring is intact, a spur or a broken ring; never endorse retaining ring protection on an unassessed remaining radial. Verify applicable ring-specific requirements from the relevant BS 7671 edition.
 - **Domestic locations:** bathrooms/shower rooms, concealed cable routes, outdoor accessories, buried cables and detached garages/outbuildings. Check relevant special-location requirements rather than assuming one generic domestic rule.
 - **Special loads/sources:** cooking, showers, electric heating/heat pumps, EV charging, PV, storage and backup. Check RCD suitability, isolation, source interaction, neutral/earthing arrangements, changeover and DNO requirements where relevant.
 - **Building interfaces:** penetrations and fire stopping, structural drilling/notching, damp/weather exposure, ventilation and suspected asbestos before disturbing building fabric. Seek appropriate specialist input; electrical calculations do not approve structural or asbestos work.
@@ -17,9 +18,9 @@ Use with the [standards map](standards-scope.md) and [source register](source-re
 
 ## Stop and escalate
 
-For exposed live parts, burning/overheating, damaged service equipment, suspected lost neutral/PEN or uncertain isolation, stop ordinary troubleshooting advice. Prioritise avoiding contact/use and isolation only where safe without exposure; seek urgent competent assistance or the network operator as appropriate. For fire or immediate threat to life, use emergency services. Do not suggest removing service fuses, opening seals or repeated energisation to diagnose the problem.
+For exposed live parts, burning/overheating, damaged service equipment, suspected lost neutral/PEN or uncertain isolation, stop ordinary troubleshooting advice. Prioritise avoiding contact/use and safe isolation only where safe without exposure; seek urgent competent assistance or the network operator as appropriate. For fire or immediate threat to life, use emergency services. Do not suggest live work, bypassing protection, removing service fuses, opening sealed DNO equipment, repeated energisation or energising an unverified alteration to obtain evidence.
 
-Live verification may be needed in a competent person's planned test sequence; that is not permission for unqualified live probing. Prefer dead tests where suitable. Include PV, batteries, generators and other backfeeds in any isolation assessment.
+Prioritise safe isolation, proving dead with suitable equipment and competent inspection/testing. Live verification may be needed in a competent person's planned test sequence; that is not permission for unqualified live probing. Prefer dead tests where suitable. Include PV, batteries, generators and other backfeeds in any isolation assessment.
 
 ## Software rule acceptance
 
